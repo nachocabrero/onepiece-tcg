@@ -46,7 +46,7 @@ RUN chown -R www-data:www-data storage bootstrap/cache database \
     && mkdir -p storage/framework/cache/data storage/framework/sessions storage/framework/views storage/fonts \
     && chown -R www-data:www-data storage/framework storage/fonts \
     && mkdir -p /app-seed \
-    && cp database/database.sqlite /app-seed/database.sqlite \
+    && cp database/catalogo/cartas.sqlite /app-seed/database.sqlite \
     && curl -fsSL -o storage/fonts/NotoSansJP-Regular.ttf "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansjp/NotoSansJP%5Bwght%5D.ttf"
 
 COPY docker/php.ini /usr/local/etc/php/conf.d/app.ini

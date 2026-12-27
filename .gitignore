@@ -10,3 +10,23 @@ storage/fonts/*
 /.phpunit.result.cache
 .DS_Store
 Thumbs.db
+
+# Datos de usuarios: nunca en git. Lo único que se guarda es el catálogo de cartas
+# (sin usuarios), que siembra la base en el primer arranque.
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sql
+*.sql.gz
+*.csv
+*.xlsx
+*.pdf
+*.zip
+!/database/catalogo/cartas.sqlite
+/storage/app/*
+!/storage/app/.gitignore
+!/storage/app/public/
+/storage/app/public/*
+!/storage/app/public/.gitignore
+.env.*
+!.env.example

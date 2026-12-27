@@ -1,1 +1,4 @@
 *.sqlite*
+
+# Catálogo de cartas sin usuarios (semilla del primer arranque)
+!/catalogo/cartas.sqlite
